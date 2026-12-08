@@ -1,0 +1,5 @@
+# Never send these into the image build
+.env
+venv/
+__pycache__/
+*.log

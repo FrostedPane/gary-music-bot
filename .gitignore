@@ -1,0 +1,16 @@
+# Secrets: the bot token lives here. Never commit it.
+.env
+.env.*
+!.env.example
+
+# Local Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and editor junk
+*.log
+.vscode/
+.idea/
+.DS_Store

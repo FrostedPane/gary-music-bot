@@ -1,0 +1,5 @@
+discord.py[voice]>=2.7.1
+yt-dlp[default,deno]
+python-dotenv
+# discord.py 2.7.1 doesn't call davey 0.2's new transition API, so with davey 0.2 voice is silent
+davey<0.2
